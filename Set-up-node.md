@@ -18,11 +18,11 @@ echo "rpcuser=jdgjg
 rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
 ```
 6. Download the bootstrap: `wget -O ~/.dogecoin/bootstrap.dat https://bootstrap.chain.so/bootstrap.dat`
-7. Start up dogecoind: `~/dogecoin-1.10.0/bin/dogecoind &|`
-8. Wait for dogecoind to import the bootstrap.dat and fully sync. You can check the status using `~/dogecoin-1.10.0/bin/dogecoin-cli getinfo`. Compare the `blocks` number to the last block reported at [chain.so/doge](https://chain.so/doge) to see if your blockchain is fully synced
-9. As soon as your wallet is fully synced you can stop dogecoind and remove the old bootstrap file: `~/dogecoin-1.10.0/bin/dogecoin-cli stop && rm ~/.dogecoin/bootstrap.dat.old`
-10. Afterwards you can start dogecoind again, and you should be running a fullnode now: `~/dogecoin-1.10.0/bin/dogecoind &|`
+7. Start up dogecoind: `~/dogecoin-1.10.0/bin/dogecoind &`
+8. You can check the status of your core wallet using `~/dogecoin-1.10.0/bin/dogecoin-cli getinfo`.
+10. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
 
 ### Tips
 * To prevent dogecoind from stopping as soon as you close the ssh connection: `apt install tmux` [TL;DR](https://github.com/tldr-pages/tldr/blob/master/pages/common/tmux.md)
 * To make your VPS more secure, set up a firewall: `apt install ufw` (eg. `ufw allow 22`, `ufw allow 22556`, `ufw enable`
+* If you have space issues you can get rid of the old bootstrap file. Shutdown the wallet first though: `~/dogecoin-1.10.0/bin/dogecoin-cli stop && rm ~/.dogecoin/bootstrap.dat.old`
