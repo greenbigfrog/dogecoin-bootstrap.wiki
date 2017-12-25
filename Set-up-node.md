@@ -12,7 +12,7 @@
 2. Get the binary files: `wget https://github.com/dogecoin/dogecoin/releases/download/v1.10.0/dogecoin-1.10.0-linux64.tar.gz`
 3. Unpack the `tar.gz`: `tar -zxvf dogecoin-1.10.0-linux64.tar.gz`
 4. Launch dogecoind once (to generate folder structure etc.): `~/dogecoin-1.10.0/bin/dogecoind` (ignore the message)
-5. Set a `rpcuser` and rpcpassword` in `~/.dogecoin/dogecoin.conf`:
+5. Set a `rpcuser` and `rpcpassword` in `~/.dogecoin/dogecoin.conf`:
 ```
 echo "rpcuser=jdgjg
 rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
