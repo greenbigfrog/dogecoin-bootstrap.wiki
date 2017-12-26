@@ -22,6 +22,16 @@ rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
 8. You can check the status of your core wallet using `~/dogecoin-1.10.0/bin/dogecoin-cli getinfo`.
 10. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
 
+## Alternative
+I've set up a script which allows you to do everything mentioned above in a lot less commands:
+```
+wget https://raw.githubusercontent.com/greenbigfrog/full-node-scripts/master/dogecoin.sh
+chmod +x dogecoin.sh
+./dogecoin.sh
+echo 'done'
+```
+Be aware though, that running this script is a "security risk", and you should rather be executing the commands one by one!
+
 ### Tips
 * To prevent dogecoind from stopping as soon as you close the ssh connection: `apt install tmux` [TL;DR](https://github.com/tldr-pages/tldr/blob/master/pages/common/tmux.md)
 * To make your VPS more secure, set up a firewall: `apt install ufw` (eg. `ufw allow 22`, `ufw allow 22556`, `ufw enable`
