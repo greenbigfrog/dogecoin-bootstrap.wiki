@@ -3,9 +3,13 @@
 * Connect to the VPS via ssh
 
 ## VPS requirements:
-* at least one core, minimum of 2 recommended
-* at least 1 GB RAM, minimum of 2 GB recommended
-* at least 20 GB disk
+* minimum 2 Core's
+* at least 4 GB RAM
+* at least 50 GB disk space
+* a lot of bandwidth (don't start unless you get at least 2 TB bandwidth)
+
+## What VPS do I recommend:
+I recommend using the 60GB SSD VPS from vultr. If you use the following ref URL, I can assure you, I'll use the profits towards supporting the dogecoin community https://www.vultr.com/?ref=7274718
 
 # How to set up a Dogecoin Core Full Node
 1. Make sure your system is up to date: 
@@ -53,7 +57,7 @@ echo 'done'
 ```
 Be aware though, that running this script is a "security risk", and you should rather be executing the commands one by one!
 
-### Tips
+### Tips (most tips are integrated into the install script)
 * To prevent dogecoind from stopping as soon as you close the ssh connection: `apt install tmux` [TL;DR](https://github.com/tldr-pages/tldr/blob/master/pages/common/tmux.md)
 * To make your VPS more secure, set up a firewall: `apt install ufw` (eg. `ufw allow 22`, `ufw allow 22556`, `ufw enable`
 * If you have space issues you can get rid of the old bootstrap file. Shutdown the wallet first though: `~/dogecoin-1.10.0/bin/dogecoin-cli stop && rm ~/.dogecoin/bootstrap.dat.old`
@@ -66,3 +70,6 @@ swapon /swapfile
 cp /etc/fstab /etc/fstab.bak
 echo '/swapfile none swap sw 0 0' >> /etc/fstab
 ```
+
+# Setting up multiple nodes
+I recommend setting up one VPS, and then creating a bootstrap, from which you then can create even more VPSs which don't have to sync with the blockchain anymore.
