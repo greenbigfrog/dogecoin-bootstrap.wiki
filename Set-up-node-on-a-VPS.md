@@ -6,7 +6,7 @@
 * minimum 2 Core's
 * at least 4 GB RAM
 * at least 50 GB disk space
-* a lot of bandwidth (don't start unless you get at least 2 TB bandwidth)
+* a lot of bandwidth (don't start unless you have at least 2 TB bandwidth)
 
 ## What VPS do I recommend:
 I recommend using the 60GB SSD VPS from vultr. If you use the following ref URL, I can assure you, I'll use the profits towards supporting the dogecoin community https://www.vultr.com/?ref=7274718
