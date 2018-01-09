@@ -33,19 +33,23 @@ mkdir ~/.dogecoin
 echo "rpcuser=jdgjg
 rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
 ```
-6. Download/Torrent the bootstrap: 
+6. Download the torrent file:
 ```
-aria2c --dir=/root/.dogecoin/ --seed-time=10 'magnet:?xt=urn:btih:5d0bd944a910f721b526e3613204e78a153ced62&dn=bootstrap.dat&tr=udp%3A%2F%2Feddie4.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Finferno.demonoid.pw%3A3395%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Fglotorrents.pw%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337&tr=http%3A%2F%2Fipv4.tracker.harry.lu%2Fannounce&tr=http%3A%2F%2Fmgtracker.org%3A2710%2Fannounce&tr=udp%3A%2F%2Fbuyvm.theoks.net%3A6969%2Fannounce'
+wget http://jrn.me.uk/dogecoin_torrents/bootstrap_2018-01-09.dat.torrent
 ```
-7. Start up dogecoind:
+7. Download/Torrent the bootstrap: 
+```
+aria2c --dir=/root/.dogecoin/ --seed-time=10 bootstrap_2018-01-09.dat.torrent
+```
+8. Start up dogecoind:
 ```
 ~/dogecoin-1.10.0/bin/dogecoind &
 ```
-8. You can check the status of your core wallet using:
+9. You can check the status of your core wallet using:
 ```
 ~/dogecoin-1.10.0/bin/dogecoin-cli getinfo
 ```
-10. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
+11. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
 
 ## Alternative
 I've set up a script which allows you to do everything mentioned above in a lot less commands:
