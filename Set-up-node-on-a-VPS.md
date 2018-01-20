@@ -37,19 +37,23 @@ rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
 ```
 wget http://jrn.me.uk/dogecoin_torrents/bootstrap_2018-01-09.dat.torrent
 ```
-7. Download/Torrent the bootstrap: 
+7. Install aria2:
+```
+apt install aria2
+```
+8. Download/Torrent the bootstrap: 
 ```
 aria2c --dir=/root/.dogecoin/ --seed-time=10 bootstrap_2018-01-09.dat.torrent
 ```
-8. Start up dogecoind:
+9. Start up dogecoind:
 ```
 ~/dogecoin-1.10.0/bin/dogecoind &
 ```
-9. You can check the status of your core wallet using:
+10. You can check the status of your core wallet using:
 ```
 ~/dogecoin-1.10.0/bin/dogecoin-cli getinfo
 ```
-11. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
+12. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
 
 ## Alternative
 I've set up a script which allows you to do everything mentioned above in a lot less commands:
