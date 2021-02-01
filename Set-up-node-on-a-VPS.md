@@ -24,24 +24,24 @@ wget https://github.com/dogecoin/dogecoin/releases/download/v1.14.2/dogecoin-1.1
 ```
 tar -zxvf dogecoin-1.14.2-x86_64-linux-gnu.tar.gz
 ```
-6. Download the torrent file:
+4. Download the torrent file:
 ```
 wget https://github.com/greenbigfrog/dogecoin-bootstrap/releases/download/v2021.01.29/dogecoin-bootstrap-2021-01-29.torrent
 ```
-7. Install aria2:
+5. Install aria2:
 ```
 apt install aria2
 ```
-8. Download/Torrent the bootstrap: 
+6. Download/Torrent the bootstrap: 
 ```
 aria2c --bt-max-peers=0 dogecoin-bootstrap-2021-01-29.torrent
 ```
 (For seeding (highly recommended): `aria2c --check-integrity=true --bt-max-peers=0 --seed-ratio=0 dogecoin-bootstrap-2021-01-29.torrent`
-X. Link the folders ("Hack" due to aria2c automatically creating a subfolder for  multi file torrent)
+7. Link the folders ("Hack" due to aria2c automatically creating a subfolder for  multi file torrent)
 ```
 ln -s dogecoin-bootstrap-2021-01-29 .dogecoin
 ```
-5. Set a `rpcuser` and `rpcpassword` in `~/.dogecoin/dogecoin.conf`:
+8. Set a `rpcuser` and `rpcpassword` in `~/.dogecoin/dogecoin.conf`:
 ```
 echo "rpcuser=jdgjg
 rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
@@ -54,7 +54,7 @@ rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
 ```
 ~/dogecoin-1.14.2/bin/dogecoin-cli getinfo
 ```
-12. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
+11. If the `connections` in `getinfo` is greater then 8, you are successfully running a full core node!
 
 ### Tips (most tips are integrated into the install script)
 * To prevent dogecoind from stopping as soon as you close the ssh connection: `apt install tmux` [TL;DR](https://github.com/tldr-pages/tldr/blob/master/pages/common/tmux.md)
