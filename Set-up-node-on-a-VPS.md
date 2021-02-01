@@ -72,3 +72,13 @@ echo '/swapfile none swap sw 0 0' >> /etc/fstab
 
 # Setting up multiple nodes
 I recommend setting up one VPS, and then creating a bootstrap/backup, from which you then can create even more VPSs which don't have to sync with the blockchain anymore.
+
+
+### Addnodes
+```
+~/dogecoin-1.14.2/bin/dogecoin-cli addnode dnf-1.gbf.re add
+~/dogecoin-1.14.2/bin/dogecoin-cli addnode dnf-2.gbf.re add
+~/dogecoin-1.14.2/bin/dogecoin-cli addnode dnf-3.gbf.re add
+~/dogecoin-1.14.2/bin/dogecoin-cli addnode doge2-eu.langerhans.de add
+~/dogecoin-1.14.2/bin/dogecoin-cli addnode doge3-eu.langerhans.de add
+```
