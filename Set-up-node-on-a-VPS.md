@@ -36,7 +36,8 @@ apt install aria2
 ```
 aria2c --bt-max-peers=0 dogecoin-bootstrap-2021-01-29.torrent
 ```
-(For seeding (highly recommended): `aria2c --check-integrity=true --bt-max-peers=0 --seed-ratio=0 dogecoin-bootstrap-2021-01-29.torrent`
+(For seeding (highly recommended): `aria2c --check-integrity=true --bt-max-peers=0 --seed-ratio=0 dogecoin-bootstrap-2021-01-29.torrent`)
+
 7. Link the folders ("Hack" due to aria2c automatically creating a subfolder for  multi file torrent)
 ```
 ln -s dogecoin-bootstrap-2021-01-29 .dogecoin
