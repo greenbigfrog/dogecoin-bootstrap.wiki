@@ -45,8 +45,11 @@ ln -s dogecoin-bootstrap-2021-01-29 .dogecoin
 8. Set a `rpcuser` and `rpcpassword` in `~/.dogecoin/dogecoin.conf`:
 ```
 echo "rpcuser=jdgjg
-rpcpassword=dgskgdsk" >> ~/.dogecoin/dogecoin.conf
+rpcpassword=dgskgdsk
+disablewallet=1
+maxconnections=64" >> ~/.dogecoin/dogecoin.conf
 ```
+The default for `maxconnections` is 128, most machines struggle to keep up with this many connections. I've found ~64 to work on most machines if you follow my recommended specs.
 9. Start up dogecoind:
 ```
 ~/dogecoin-1.14.2/bin/dogecoind &
