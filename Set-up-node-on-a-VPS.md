@@ -80,6 +80,7 @@ I recommend setting up one VPS, and then creating a bootstrap/backup, from which
 ~/dogecoin-1.14.2/bin/dogecoin-cli addnode dnf-2.gbf.re add
 ~/dogecoin-1.14.2/bin/dogecoin-cli addnode dnf-3.gbf.re add
 ~/dogecoin-1.14.2/bin/dogecoin-cli addnode dnf-4.gbf.re add
+~/dogecoin-1.14.2/bin/dogecoin-cli addnode doge1-eu.langerhans.de add
 ~/dogecoin-1.14.2/bin/dogecoin-cli addnode doge2-eu.langerhans.de add
 ~/dogecoin-1.14.2/bin/dogecoin-cli addnode doge3-eu.langerhans.de add
 ```
